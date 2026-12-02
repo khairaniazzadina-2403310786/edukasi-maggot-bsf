@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Olah Sampah Rumah Tangga</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a href="#beranda" class="logo">GreenEve</a>
+      <button id="menuBtn" aria-expanded="false" aria-controls="menu">
+        Menu
+      </button>
+      <nav id="menu">
+        <a href="#pilah">Pilah</a>
+        <a href="#maggot">Maggot</a>
+        <a href="#biopori">Biopori</a>
+        <a href="#lain">Cara lain</a>
+        <a href="#kuis">Kuis</a>
+        <button id="themeBtn">Mode gelap</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="beranda" class="hero">
+        <div>
+          <h1>Sampah dapur, jangan langsung dibuang.</h1>
+          <p>
+            Belajar mengolah sampah rumah tangga di lingkungan perumahan dengan
+            maggot, biopori, dan cara sederhana lainnya.
+          </p>
+          <a href="#pilah" class="btn light">Mulai belajar</a>
+        </div>
+        <div class="art" aria-hidden="true">
+          <span class="circle">&#9851;&#65038;</span>
+          <span class="square"></span>
+          <span class="half"></span>
+        </div>
+      </section>
+
+      <section id="pilah">
+        <h2>Pilah <mark>dulu</mark></h2>
+        <p class="intro">
+          Pilih jenis sampah untuk melihat sebaiknya diapakan.
+        </p>
+        <div class="filters">
+          <button data-waste="sisa">Sisa nasi dan lauk</button>
+          <button data-waste="sayur">Sisa sayur</button>
+          <button data-waste="buah">Buah berair</button>
+          <button data-waste="daun">Daun kering</button>
+          <button data-waste="plastik">Botol plastik</button>
+          <button data-waste="baterai">Baterai bekas</button>
+        </div>
+        <p class="intro result" id="wasteResult" role="status"></p>
+      </section>
+
+      <section id="maggot" class="yellow">
+        <h2>Maggot BSF</h2>
+        <p class="intro">
+          Maggot adalah larva lalat tentara hitam (Black Soldier Fly) yang
+          memakan sampah organik. Bekasnya, disebut kasgot, bisa dipakai sebagai
+          pupuk.
+        </p>
+        <ol class="steps">
+          <li>
+            <b>Siapkan wadah</b>Letakkan di tempat teduh dengan sirkulasi udara
+            baik. Suhu yang disarankan 24&ndash;30&deg;C.
+          </li>
+          <li>
+            <b>Mulai dari bibit</b>Pemula bisa memulai dengan bibit larva dari
+            pembudidaya.
+          </li>
+          <li>
+            <b>Siapkan pakan</b>Pisahkan dari plastik dan bahan kimia, lalu
+            cacah atau lumatkan.
+          </li>
+          <li>
+            <b>Beri makan</b>Berikan pagi dan sore secukupnya. Habiskan dulu
+            pakan sebelumnya.
+          </li>
+          <li>
+            <b>Jaga kelembapan</b>Jika terlalu basah, tambahkan sekam, dedak,
+            serbuk gergaji, atau cacahan daun.
+          </li>
+          <li>
+            <b>Panen</b>Panen larva sesuai kebutuhan, misalnya untuk pakan ikan
+            atau unggas.
+          </li>
+        </ol>
+        <p class="intro">
+          Gunakan sarung tangan dan masker. Bicarakan lokasi wadah dengan
+          tetangga dan pengurus komplek.
+        </p>
+      </section>
+
+      <section id="biopori">
+        <h2>Mengenal <mark>biopori</mark></h2>
+        <p class="intro">
+          Lubang resapan biopori adalah lubang tegak di tanah yang diisi sampah
+          organik. Lubang ini membantu air meresap, dan isinya terurai menjadi
+          kompos.
+        </p>
+        <ol class="steps">
+          <li>
+            <b>Pilih lokasi</b>Cari tanah terbuka yang aman dari pipa dan kabel.
+            Minta izin pengurus komplek jika memakai lahan bersama.
+          </li>
+          <li>
+            <b>Buat lubang</b>Gunakan bor tanah. Ukuran yang umum berdiameter
+            10&ndash;15 cm sedalam 50&ndash;100 cm, tanpa melewati muka air
+            tanah.
+          </li>
+          <li>
+            <b>Pasang pelindung</b>Jika perlu, pakai pipa berlubang di mulut
+            lubang dan beri penutup berlubang.
+          </li>
+          <li>
+            <b>Isi sampah organik</b>Masukkan daun kering, sisa sayur, dan kulit
+            buah.
+          </li>
+          <li>
+            <b>Rawat</b>Tambahkan sampah saat isinya menyusut. Pastikan lubang
+            selalu tertutup.
+          </li>
+          <li>
+            <b>Ambil kompos</b>Setelah sampah terurai, angkat komposnya, lalu
+            isi kembali lubangnya.
+          </li>
+        </ol>
+      </section>
+
+      <section id="lain">
+        <h2>Cara lain</h2>
+        <p class="intro">Tekan salah satu pilihan untuk melihat caranya.</p>
+        <div class="methods">
+          <details name="cara">
+            <summary><span class="dot purple"></span>Kompos</summary>
+            <ol>
+              <li>Siapkan wadah berpenutup yang diberi lubang udara.</li>
+              <li>Alasi dengan daun kering atau tanah.</li>
+              <li>
+                Masukkan sisa sayur dan kulit buah yang sudah dipotong kecil.
+              </li>
+              <li>Tutup dengan lapisan daun kering.</li>
+              <li>
+                Aduk berkala. Jika becek, tambah daun kering. Jika terlalu
+                kering, percikkan sedikit air.
+              </li>
+              <li>
+                Kompos siap dipakai saat warnanya gelap, remah, dan berbau
+                seperti tanah.
+              </li>
+            </ol>
+          </details>
+          <details name="cara">
+            <summary><span class="dot coral"></span>Pupuk organik cair</summary>
+            <ol>
+              <li>
+                Siapkan sisa sayur dan buah, air, bioaktivator seperti EM4, gula
+                atau molase, dan wadah berpenutup.
+              </li>
+              <li>Potong kecil bahan organik, lalu masukkan ke wadah.</li>
+              <li>
+                Larutkan bioaktivator dan gula dalam air sesuai takaran di
+                kemasan, lalu tuang ke wadah. Sisakan ruang kosong di bagian
+                atas.
+              </li>
+              <li>
+                Tutup dan simpan di tempat teduh. Buka tutupnya sebentar secara
+                berkala untuk melepas gas.
+              </li>
+              <li>
+                Setelah fermentasi selesai sesuai petunjuk bioaktivator, saring
+                cairannya.
+              </li>
+              <li>
+                Encerkan sebelum dipakai dan coba dulu pada sedikit tanaman.
+              </li>
+            </ol>
+          </details>
+        </div>
+      </section>
+      <section id="kuis" class="yellow">
+        <h2>Uji pemahamanmu</h2>
+        <form id="quiz" class="quiz"></form>
+        <p class="intro result" id="score" role="status"></p>
+      </section>
+
+      <section id="sumber">
+        <h2>Sumber bacaan</h2>
+        <ul class="sources">
+          <li>
+            <a
+              href="https://piat.ugm.ac.id/wp-content/uploads/sites/647/2021/04/Booklet-BSF-.pdf"
+              >Booklet BSF, PIAT UGM</a
+            >
+          </li>
+          <li>
+            <a href="https://core.ac.uk/download/478724364.pdf"
+              >Artikel Lubang Resapan Biopori</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://journal.uii.ac.id/JATTEC/article/download/27341/15380/93450"
+              >Evaluasi Lubang Resapan Biopori, Universitas Islam Indonesia</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://ejournal.undip.ac.id/index.php/ilmulingkungan/article/view/45835"
+              >Pupuk Organik Cair dan Kompos, Jurnal Ilmu Lingkungan Undip</a
+            >
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Edukasi pengolahan sampah rumah tangga</p>
+      <p>&copy; <span id="year"></span> Est</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

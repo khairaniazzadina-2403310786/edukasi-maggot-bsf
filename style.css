@@ -1,0 +1,373 @@
+:root {
+  --bg: #fbfaf6;
+  --text: #151515;
+  --card: #ffffff;
+  --green: #14633f;
+  --yellow: #ffd94a;
+  --purple: #a9a6f5;
+  --coral: #ff8f7a;
+}
+body.dark {
+  --bg: #121513;
+  --text: #f1f1ec;
+  --card: #1e2320;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+button,
+input,
+textarea {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+a {
+  color: inherit;
+}
+section {
+  padding: 80px 8%;
+  scroll-margin-top: 60px;
+}
+h1 {
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  line-height: 1.05;
+  margin-bottom: 20px;
+}
+h2 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  text-align: center;
+  margin-bottom: 32px;
+}
+mark {
+  background: var(--yellow);
+  color: #151515;
+  padding: 0 8px;
+  border-radius: 10px;
+}
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 8%;
+  background: var(--green);
+  color: #fff;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+#menu {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+#menu a {
+  text-decoration: none;
+}
+#menuBtn,
+#themeBtn {
+  background: none;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 8px;
+  padding: 5px 12px;
+}
+#menuBtn {
+  display: none;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+  align-items: center;
+  background: var(--green);
+  color: #fff;
+}
+.hero h1 {
+  font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+}
+.hero p {
+  max-width: 440px;
+  margin-bottom: 28px;
+}
+.btn {
+  display: inline-block;
+  background: var(--green);
+  color: #fff;
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 28px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.btn.light {
+  background: #fff;
+  color: #151515;
+}
+.art {
+  position: relative;
+  height: 340px;
+  max-width: 380px;
+  width: 100%;
+  margin: auto;
+}
+.art span {
+  position: absolute;
+}
+.circle {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: var(--purple);
+  top: 30px;
+  left: 40px;
+  display: grid;
+  place-items: center;
+  font-size: 7rem;
+  font-weight: 800;
+  color: #151515;
+}
+.square {
+  width: 90px;
+  height: 90px;
+  background: var(--yellow);
+  transform: rotate(20deg);
+  border-radius: 12px;
+  top: 0;
+  right: 20px;
+}
+.half {
+  width: 190px;
+  height: 95px;
+  background: var(--coral);
+  border-radius: 0 0 190px 190px;
+  bottom: 0;
+  right: 10px;
+}
+
+.intro {
+  max-width: 640px;
+  margin: auto;
+  text-align: center;
+}
+.yellow {
+  background: var(--yellow);
+  color: #151515;
+}
+.intro {
+  max-width: 640px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+.yellow {
+  background: var(--yellow);
+  color: #151515;
+}
+.result {
+  margin-top: 12px;
+  font-weight: 600;
+  min-height: 1.6em;
+}
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+  max-width: 960px;
+  margin: 0 auto 28px;
+  list-style-position: inside;
+}
+.steps li {
+  background: var(--card);
+  color: var(--text);
+  border-radius: 16px;
+  padding: 20px;
+}
+.steps b {
+  display: block;
+  margin: 6px 0;
+}
+.quiz {
+  max-width: 640px;
+  margin: auto;
+}
+.quiz fieldset {
+  border: 0;
+  margin-bottom: 24px;
+}
+.quiz legend {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.quiz label {
+  display: block;
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+.quiz input {
+  margin-right: 10px;
+}
+.quiz .note {
+  font-size: 0.95rem;
+}
+.quiz .btn {
+  width: 100%;
+  margin-bottom: 10px;
+}
+.sources {
+  max-width: 640px;
+  margin: auto;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+.filters button {
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--green);
+  border-radius: 30px;
+  padding: 8px 20px;
+}
+.filters button.active {
+  background: var(--green);
+  color: #fff;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 300px));
+  justify-content: center;
+  gap: 24px;
+}
+.card {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+.thumb {
+  height: 140px;
+  width: 140px;
+  margin: 0 auto 16px;
+}
+.purple {
+  background: var(--purple);
+  border-radius: 50%;
+}
+.green {
+  background: var(--green);
+  transform: rotate(45deg) scale(0.72);
+  border-radius: 12px;
+}
+.coral {
+  background: var(--coral);
+  border-radius: 70px 70px 12px 12px;
+}
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 32px 8%;
+  background: #111;
+  color: #fff;
+}
+.methods {
+  max-width: 640px;
+  margin: auto;
+}
+.methods details {
+  background: var(--card);
+  border-radius: 16px;
+  margin-bottom: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+.methods summary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 20px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+.methods summary::-webkit-details-marker {
+  display: none;
+}
+.methods summary::after {
+  content: "+";
+  margin-left: auto;
+  font-size: 1.4rem;
+}
+.methods details[open] summary::after {
+  content: "\2212";
+}
+.methods ol {
+  padding: 0 24px 20px 42px;
+}
+.methods li {
+  margin-bottom: 8px;
+}
+.dot {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+}
+@media (max-width: 760px) {
+  #menuBtn {
+    display: block;
+  }
+  #menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    padding: 20px;
+    background: var(--green);
+  }
+  #menu.open {
+    display: flex;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .art {
+    height: 300px;
+    max-width: 320px;
+  }
+  .circle {
+    width: 220px;
+    height: 220px;
+    left: 20px;
+  }
+  section {
+    padding: 60px 6%;
+  }
+}
